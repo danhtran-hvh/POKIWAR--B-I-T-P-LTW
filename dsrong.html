@@ -3,287 +3,214 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Danh Sách Rồng</title>
+    <title>Thư Viện Rồng - Đảo Rồng Mobile</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header class="top-nav">
         <div class="logo">🐾 THƯ VIỆN RỒNG</div>
-        <a href="index.html" class="event-button" style="text-decoration: none;">🏠 VỀ TRANG CHỦ</a>
+        <a href="index.html" class="event-button">🏠 VỀ TRANG CHỦ</a>
     </header>
 
-    <main class="hero" style="padding: 40px 20px;">
-        <h1 class="main-title"> 🐉HỘI ĐỒNG BÁ VƯƠNG LONG🐉</h1>
+    <main class="hero-library" style="padding: 40px 20px;">
+        <h1 class="main-title">🐉 HỘI ĐỒNG BÁ VƯƠNG LONG 🐉</h1>
         <p class="subtitle">Nơi tụ hội của những chiến binh huyền thoại mang trong mình sức chiến đấu mãnh liệt</p>
 
-        <div class="pet-grid">
+        <div class="filter-container" style="text-align: center; margin-bottom: 30px;">
             <div class="filter-menu">
-    <button class="filter-btn active" onclick="filterPets('all', this)">💎 Tất cả</button>
-    <button class="filter-btn" onclick="filterPets('type-fire', this)">🔥 Hệ Hỏa</button>
-    <button class="filter-btn" onclick="filterPets('type-water', this)">💧 Hệ Thủy</button>
-    <button class="filter-btn" onclick="filterPets('type-grass', this)">🌿 Hệ Mộc</button>
-    <button class="filter-btn" onclick="filterPets('type-ice', this)">❄️ Hệ Băng</button>
-    <button class="filter-btn" onclick="filterPets('type-metal', this)">✨ Hệ Kim</button>
-    <button class="filter-btn" onclick="filterPets('type-soul', this)">🖤 Hệ Linh Hồn</button>
-
+                <button class="filter-btn active" onclick="filterPets('all', this)">💎 Tất cả</button>
+                <button class="filter-btn" onclick="filterPets('type-fire', this)">🔥 Hệ Hỏa</button>
+                <button class="filter-btn" onclick="filterPets('type-water', this)">💧 Hệ Thủy</button>
+                <button class="filter-btn" onclick="filterPets('type-grass', this)">🌿 Hệ Mộc</button>
+                <button class="filter-btn" onclick="filterPets('type-ice', this)">❄️ Hệ Băng</button>
+                <button class="filter-btn" onclick="filterPets('type-metal', this)">✨ Hệ Kim</button>
+                <button class="filter-btn" onclick="filterPets('type-soul', this)">🖤 Hệ Linh Hồn</button>
             </div>
-            <div class="pet-item">
+        </div>
+
+        <div class="pet-grid">
+            
+            <div class="pet-item type-fire">
                 <div class="pet-image-container">
                     <img src="anhrong/cuuhoangphuonglong.png" alt="Cửu Hoàng Phượng">
                 </div>
                 <div class="pet-info">
                     <h3>Cửu Hoàng Phượng</h3>
                     <span class="pet-type type-fire">Hệ Hỏa</span>
-                    <div class="pet-stats">
-                        <span>⚔️ 15.000</span>
-                        <span>❤️ 9000</span>
-                    </div>
-                    <button class="btn-cyan" onclick="openModal(this)"
-                        data-desc="Sinh ra từ ngọn lửa cổ xưa của thiên địa, đại diện cho chín tầng sức mạnh và sự tái sinh bất diệt."
-                        data-skill="Hỏa thiên lĩnh vực, Hỏa lôi cầu, Hồi sinh huyết mạch"
-                        data-rarity="Cực hiếm (SSR)">CHI TIẾT</button>
+                    <div class="pet-stats"><span>⚔️ 15.000</span><span>❤️ 9.000</span></div>
+                    <button class="btn-cyan" onclick="openModal(this)" data-desc="Sinh ra từ ngọn lửa cổ xưa, đại diện cho chín tầng sức mạnh và sự tái sinh bất diệt." data-skill="Hỏa thiên lĩnh vực, Hỏa lôi cầu" data-rarity="Cực hiếm (SSR)">CHI TIẾT</button>
                 </div>
             </div>
-            <div class="pet-item">
+
+            <div class="pet-item type-metal">
                 <div class="pet-image-container">
                     <img src="anhrong/Hoathienthan.png" alt="Hoả Thiên Thần">
                 </div>
                 <div class="pet-info">
-                    <h3>Hoả Thiên thần</h3>
+                    <h3>Hoả Thiên Thần</h3>
                     <span class="pet-type type-metal">Hệ Kim</span>
-                    <div class="pet-stats">
-                        <span>⚔️ 55.000</span>
-                        <span>❤️ 35.000</span>
-                    </div>
-                    <button class="btn-cyan" onclick="openModal(this)"
-                        data-desc ="Được sinh ra từ ngọn lửa nguyên thủy của thiên giới, Hoả Thiên Thần mang đôi cánh bùng cháy, mỗi nhịp đập là một lần thiêu rụi bóng tối. Không chỉ là chiến binh của ánh sáng, mà còn là ngọn lửa thử thách ý chí con người."
-                        data-skill="Nguyệt quang chi vực, Tinh tú lạc, Vô ảnh bộ"
-                        data-rarity="Hiếm (SR)">CHI TIẾT</button>
+                    <div class="pet-stats"><span>⚔️ 55.000</span><span>❤️ 35.000</span></div>
+                    <button class="btn-cyan" onclick="openModal(this)" data-desc="Chiến binh của ánh sáng mang đôi cánh bùng cháy, thử thách ý chí kẻ đối diện." data-skill="Nguyệt quang chi vực, Tinh tú lạc" data-rarity="Hiếm (SR)">CHI TIẾT</button>
                 </div>
             </div>
-            <div class="pet-item">
+
+            <div class="pet-item type-soul">
                 <div class="pet-image-container">
                     <img src="anhrong/nguyetthanlong.png" alt="Nguyệt Thần Long">
                 </div>
                 <div class="pet-info">
                     <h3>Nguyệt Thần Long</h3>
-                    <span class="pet-type type-soul">Hệ Linh hồn</span>
-                    <div class="pet-stats">
-                        <span>⚔️ 12.000</span>
-                        <span>❤️ 10.000</span>
-                    </div>
-                    <button class="btn-cyan" onclick="openModal(this)"
-                        data-desc="Linh long của ánh trăng, chúa tể màn đêm tĩnh lặng và sức mạnh huyền bí, linh thú sở hữu sức mạnh của ánh trăng huyền bí, có khả năng điều khiển tâm trí kẻ thù."
-                        data-skill="Nguyệt quang chi vực, Tinh tú lạc, Vô ảnh bộ"
-                        data-rarity="Hiếm (SR)">CHI TIẾT</button>
+                    <span class="pet-type type-soul">Hệ Linh Hồn</span>
+                    <div class="pet-stats"><span>⚔️ 12.000</span><span>❤️ 10.000</span></div>
+                    <button class="btn-cyan" onclick="openModal(this)" data-desc="Chúa tể màn đêm tĩnh lặng, sở hữu khả năng điều khiển tâm trí bằng ảo ảnh nguyệt quang." data-skill="Tinh tú lạc, Vô ảnh bộ" data-rarity="Hiếm (SR)">CHI TIẾT</button>
                 </div>
             </div>
 
-            <div class="pet-item">
+            <div class="pet-item type-ice">
                 <div class="pet-image-container">
                     <img src="anhrong/haclongvuong.png" alt="Hắc Long Vương">
                 </div>
                 <div class="pet-info">
                     <h3>Hắc Long Vương</h3>
                     <span class="pet-type type-ice">Hệ Băng</span>
-                    <div class="pet-stats">
-                        <span>⚔️ 10.000</span>
-                        <span>❤️ 9000</span>
-                    </div>
-                    <button class="btn-cyan" onclick="openModal(this)"
-                        data-desc="Vị vua của long tộc bóng tối, kẻ thống lĩnh quyền năng hủy diệt và tham vọng vô tận, sự hiện diện của hắn cũng đủ khiến đất trời run rẩy."
-                        data-skill="Thủy triều gầm thét, Khiên nước vĩnh cửu"
-                        data-rarity="Thần thoại (UR)">CHI TIẾT</button>
+                    <div class="pet-stats"><span>⚔️ 10.000</span><span>❤️ 9.000</span></div>
+                    <button class="btn-cyan" onclick="openModal(this)" data-desc="Vị vua bóng tối, kẻ thống lĩnh quyền năng hủy diệt khiến đất trời run rẩy." data-skill="Thủy triều gầm thét, Khiên nước vĩnh cửu" data-rarity="Thần thoại (UR)">CHI TIẾT</button>
                 </div>
             </div>
-            <div class="pet-item">
+
+            <div class="pet-item type-grass">
                 <div class="pet-image-container">
                     <img src="anhrong/matroilucbao.png" alt="Ma Trơi Lục Bảo">
                 </div>
                 <div class="pet-info">
                     <h3>Ma Trơi Lục Bảo</h3>
                     <span class="pet-type type-grass">Hệ Mộc</span>
-                    <div class="pet-stats">
-                        <span>⚔️ 9000</span>
-                        <span>❤️ 8000</span>
-                    </div>
-                    <button class="btn-cyan" onclick="openModal(this)"
-                        data-desc="Linh hồn u ảnh mang sắc xanh huyền bí, kẻ dẫn lối giữa ranh giới sinh tử, xuất hiện trong màn sương dày đặc của rừng sâu và nghĩa địa cổ, ánh sáng xanh ngọc ấy là kết tinh của oán niệm và năng lượng cổ xưa, vừa mê hoặc, vừa nguy hiểm."
-                        data-skill="Ma trơi hống, Khiên ma cuồng bạo, Nanh xương khát máu, Cuồng nộ"
-                        data-rarity="Thần thoại (UR)">CHI TIẾT</button>
+                    <div class="pet-stats"><span>⚔️ 9.000</span><span>❤️ 8.000</span></div>
+                    <button class="btn-cyan" onclick="openModal(this)" data-desc="Linh hồn u ảnh mang sắc xanh huyền bí, kết tinh từ năng lượng rừng sâu cổ xưa." data-skill="Ma trơi hống, Nanh xương khát máu" data-rarity="Thần thoại (UR)">CHI TIẾT</button>
                 </div>
             </div>
-           <div class="pet-item">
+
+            <div class="pet-item type-ice">
                 <div class="pet-image-container">
                     <img src="anhrong/tuyetde.png" alt="Thiên Vương Tuyết Đế">
                 </div>
                 <div class="pet-info">
                     <h3>Thiên Vương Tuyết Đế</h3>
                     <span class="pet-type type-ice">Hệ Băng</span>
-                    <div class="pet-stats">
-                        <span>⚔️ 15.000</span>
-                        <span>❤️ 12.000</span>
-                    </div>
-                    <button class="btn-cyan" onclick="openModal(this)"
-                        data-desc="Đấng thống trị băng giá, vị vua của mùa đông vĩnh cửu.Sinh ra từ cơn bão tuyết cổ đại, Tuyết Đế mang trên mình vương miện băng tinh khiết và ánh mắt lạnh hơn cả hàn sương ngàn năm. Mỗi bước chân là một lần mặt đất đóng băng, mỗi cái vung tay là một trận cuồng phong tuyết trắng."
-                        data-skill="Tuyết lỡ, Băng Bích Chi Vương, Băng Chi Thuạt"
-                        data-rarity="Thần thoại (UR)">CHI TIẾT</button>
+                    <div class="pet-stats"><span>⚔️ 15.000</span><span>❤️ 12.000</span></div>
+                    <button class="btn-cyan" onclick="openModal(this)" data-desc="Đấng thống trị mùa đông vĩnh cửu, sinh ra từ những cơn bão tuyết cổ đại." data-skill="Tuyết lỡ, Băng Bích Chi Vương" data-rarity="Thần thoại (UR)">CHI TIẾT</button>
                 </div>
             </div>
-            <div class="pet-item">
+
+            <div class="pet-item type-soul">
                 <div class="pet-image-container">
-                    <img src="anhrong/khong long.png" alt="Khống Long Sắc">
+                    <img src="anhrong/khonglong.png" alt="Khống Long Sắc">
                 </div>
                 <div class="pet-info">
                     <h3>Khống Long Sắc</h3>
-                    <span class="pet-type type-soul">Hệ Linh hồn</span>
-                    <div class="pet-stats">
-                        <span>⚔️ 6000</span>
-                        <span>❤️ 5000</span>
-                    </div>
-                    <button class="btn-cyan" onclick="openModal(this)"
-                        data-desc="Thực thể cổ đại mang sức mạnh của năm nguyên tố hội tụ. Cơ thể khổng lồ rực rỡ như cầu vồng sau cơn bão, mỗi gam màu đại diện cho một nguồn năng lượng khác nhau: lửa, nước, gió, đất và ánh sáng. Khi đứng sừng sững giữa chiến trường, nó giống như một bức tường không thể phá vỡ."
-                        data-skill="Sắc màu long vương, Phi thiên khống khổ, Khống Long Vực"
-                        data-rarity="Thần thoại (UR)">CHI TIẾT</button>
-                </div> 
+                    <span class="pet-type type-soul">Hệ Linh Hồn</span>
+                    <div class="pet-stats"><span>⚔️ 6.000</span><span>❤️ 5.000</span></div>
+                    <button class="btn-cyan" onclick="openModal(this)" data-desc="Thực thể cổ đại hội tụ năm nguyên tố, rực rỡ và bền bỉ như cầu vồng sau bão." data-skill="Sắc màu long vương, Khống Long Vực" data-rarity="Thần thoại (UR)">CHI TIẾT</button>
+                </div>
             </div>
-            <div class="pet-item">
+
+            <div class="pet-item type-soul">
                 <div class="pet-image-container">
                     <img src="anhrong/doatmenhvuong.png" alt="Đoạt Mệnh Vương">
                 </div>
                 <div class="pet-info">
                     <h3>Đoạt Mệnh Vương</h3>
-                    <span class="pet-type type-soul">Hệ Linh Hồn </span>
-                    <div class="pet-stats">
-                        <span>⚔️ 56.000</span>
-                        <span>❤️ 45.000</span>
-                    </div>
-                    <button class="btn-cyan" onclick="openModal(this)"
-                        data-desc="Kẻ nắm giữ ranh giới sinh tử, vị quân vương khiến số phận phải cúi đầu."
-                        data-skill="Vương Chi thần Mệnh, Sinh mệnh dẫn, Linh đao trảm"
-                        data-rarity="Cực hiếm (SSR)">CHI TIẾT</button>
+                    <span class="pet-type type-soul">Hệ Linh Hồn</span>
+                    <div class="pet-stats"><span>⚔️ 56.000</span><span>❤️ 45.000</span></div>
+                    <button class="btn-cyan" onclick="openModal(this)" data-desc="Kẻ nắm giữ ranh giới sinh tử, vị quân vương khiến số phận phải cúi đầu." data-skill="Vương Chi thần Mệnh, Linh đao trảm" data-rarity="Cực hiếm (SSR)">CHI TIẾT</button>
                 </div>
             </div>
-            <div class="pet-item">
+
+            <div class="pet-item type-fire">
+                <div class="pet-info">
                 <div class="pet-image-container">
                     <img src="anhrong/Cothanvuong.png" alt="Cơ Thần Vương">
                 </div>
-                <div class="pet-info">
                     <h3>Cơ Thần Vương</h3>
-                    <span class="pet-type type-fire">Hệ Hoả </span>
-                    <div class="pet-stats">
-                        <span>⚔️ 60.000</span>
-                        <span>❤️ 45.000</span>
-                    </div>
-                    <button class="btn-cyan" onclick="openModal(this)"
-                        data-desc="Đấng tối cao của kim loại và công nghệ cổ đại, vị vua của những cỗ máy bất tử."
-                        data-skill=" Cơ thần trảm, Cơ mao dẫn, Mưa cơ quang, Quang sát thần long"
-                        data-rarity="Cực hiếm (SSR)">CHI TIẾT</button>
+                    <span class="pet-type type-fire">Hệ Hỏa</span>
+                    <div class="pet-stats"><span>⚔️ 60.000</span><span>❤️ 45.000</span></div>
+                    <button class="btn-cyan" onclick="openModal(this)" data-desc="Đấng tối cao của công nghệ cổ đại, vị vua của những cỗ máy bất tử rực lửa." data-skill="Cơ thần trảm, Quang sát thần long" data-rarity="Cực hiếm (SSR)">CHI TIẾT</button>
                 </div>
             </div>
-            <div class="pet-item">
+
+            <div class="pet-item type-water">
                 <div class="pet-image-container">
                     <img src="anhrong/linhlong.png" alt="Linh Long">
                 </div>
                 <div class="pet-info">
                     <h3>Linh Long</h3>
-                    <span class="pet-type type-water">Hệ Nước </span>
-                    <div class="pet-stats">
-                        <span>⚔️ 2000</span>
-                        <span>❤️ 10.000</span>
-                    </div>
-                    <button class="btn-cyan" onclick="openModal(this)"
-                        data-desc="Thần long của thiên địa, hiện thân của linh khí trời đất hội tụ."
-                        data-skill="Mưa rào cứu rỗi, Đầm lầy chết chóc, Hồi sinh Long tộc"
-                        data-rarity="Cực hiếm (SSR)">CHI TIẾT</button>
+                    <span class="pet-type type-water">Hệ Thủy</span>
+                    <div class="pet-stats"><span>⚔️ 2.000</span><span>❤️ 10.000</span></div>
+                    <button class="btn-cyan" onclick="openModal(this)" data-desc="Thần long của thiên địa, hiện thân của linh khí và sự cứu rỗi từ đại dương." data-skill="Mưa rào cứu rỗi, Hồi sinh Long tộc" data-rarity="Cực hiếm (SSR)">CHI TIẾT</button>
                 </div>
             </div>
-            <div class="pet-item">
+
+            <div class="pet-item type-metal">
                 <div class="pet-image-container">
-                    <img src="anhrong/hoangkimhaclong vuong.png" alt="Hoàng Kim Hắc Long Vương">
+                    <img src="anhrong/hoangkimhaclongvuong.png" alt="Hoàng Kim Hắc Long Vương">
                 </div>
                 <div class="pet-info">
                     <h3>Hoàng Kim Hắc Long Vương</h3>
                     <span class="pet-type type-metal">Hệ Kim</span>
-                    <div class="pet-stats">
-                        <span>⚔️ 22.000</span>
-                        <span>❤️ 20.000</span>
-                    </div>
-                    <button class="btn-cyan" onclick="openModal(this)"
-                        data-desc="Đế vương tối thượng của long tộc, kẻ dung hòa giữa ánh kim rực rỡ và bóng tối vô tận. Mang trên mình lớp vảy đen tuyền ánh lên sắc vàng hoàng kim, mỗi bước di chuyển của hắn như làm rung chuyển cả thiên địa. Không chỉ là sức mạnh thuần túy, mà là quyền lực đạt đến đỉnh cao đế chế."
-                        data-skill="Thiên đế giáng lâm, Thạch nổ, Bạo liệt chi vương, Ngũ hành thời không"
-                        data-rarity="Thần thoại (UR)">CHI TIẾT</button>
+                    <div class="pet-stats"><span>⚔️ 22.000</span><span>❤️ 20.000</span></div>
+                    <button class="btn-cyan" onclick="openModal(this)" data-desc="Đế vương tối thượng, kết hợp giữa vảy đen tuyền và sắc vàng hoàng kim quyền lực." data-skill="Thiên đế giáng lâm, Ngũ hành thời không" data-rarity="Thần thoại (UR)">CHI TIẾT</button>
                 </div>
             </div>
-            <div class="pet-item">
+
+            <div class="pet-item type-grass">
                 <div class="pet-image-container">
                     <img src="anhrong/phoquanglong.png" alt="Phổ Quang Long">
                 </div>
                 <div class="pet-info">
                     <h3>Phổ Quang Long</h3>
                     <span class="pet-type type-grass">Hệ Mộc</span>
-                    <div class="pet-stats">
-                        <span>⚔️ 18.000</span>
-                        <span>❤️ 8000</span>
-                    </div>
-                    <button class="btn-cyan" onclick="openModal(this)"
-                        data-desc="Thần long của ánh sáng lan tỏa, hiện thân của qua ng minh và hy vọng.Toàn thân phát ra hào quang thuần khiết, mỗi cái vỗ cánh như rải xuống vô số tia sáng xua tan bóng tối. Phổ Quang Long không chiến đấu bằng cuồng nộ, mà bằng năng lượng quang minh thiêng liêng."
-                        data-skill="Phổ Quang Lĩnh Vực, Muôn thú gầm thét, Địa đạo chi quang"
-                        data-rarity="Thần thoại (UR)">CHI TIẾT</button>
+                    <div class="pet-stats"><span>⚔️ 18.000</span><span>❤️ 8.000</span></div>
+                    <button class="btn-cyan" onclick="openModal(this)" data-desc="Thần long của ánh sáng lan tỏa, hiện thân của quang minh và hy vọng bất diệt." data-skill="Phổ Quang Lĩnh Vực, Địa đạo chi quang" data-rarity="Thần thoại (UR)">CHI TIẾT</button>
                 </div>
             </div>
-            <div class="pet-item">
+
+            <div class="pet-item type-grass">
                 <div class="pet-image-container">
                     <img src="anhrong/sacxuan.png" alt="Sắc Xuân Long">
                 </div>
                 <div class="pet-info">
                     <h3>Sắc Xuân Long</h3>
                     <span class="pet-type type-grass">Hệ Mộc</span>
-                    <div class="pet-stats">
-                        <span>⚔️ 12.000</span>
-                        <span>❤️ 8000</span>
-                    </div>
-                    <button class="btn-cyan" onclick="openModal(this)"
-                        data-desc="Linh long của mùa xuân, kẻ mang theo sức sống và sự tái sinh. Thân rồng phủ sắc xanh non pha hồng phấn, tựa như hoa đào nở giữa trời. Mỗi lần bay lượn là một lần cây cỏ hồi sinh, hoa lá bừng nở."
-                        data-skill="Tái sinh muôn thú, Hồi phục chi quang, Mưa hoa tuyệt ngũ, Kết tinh tam thức"
-                        data-rarity="Thần thoại (UR)">CHI TIẾT</button>
+                    <div class="pet-stats"><span>⚔️ 12.000</span><span>❤️ 8.000</span></div>
+                    <button class="btn-cyan" onclick="openModal(this)" data-desc="Linh long của mùa xuân, mang theo sức sống tái sinh cho muôn loài." data-skill="Tái sinh muôn thú, Kết tinh tam thức" data-rarity="Thần thoại (UR)">CHI TIẾT</button>
                 </div>
             </div>
-            <div class="pet-item">
+
+            <div class="pet-item type-fire">
                 <div class="pet-image-container">
                     <img src="anhrong/hoathien.png" alt="Hoả Thiên Long">
                 </div>
                 <div class="pet-info">
                     <h3>Hoả Thiên Long</h3>
-                    <span class="pet-type type-fire">Hệ Lửa</span>
-                    <div class="pet-stats">
-                        <span>⚔️ 8800</span>
-                        <span>❤️ 8000</span>
-                    </div>
-                    <button class="btn-cyan" onclick="openModal(this)"
-                        data-desc="Sinh ra từ tâm điểm của thiên hỏa, Hoả Thiên Long mang đôi cánh phủ ngọn lửa đỏ thẫm, mỗi nhịp vỗ cánh đều để lại vệt sáng xé toạc tầng mây. Hơi thở của nó không chỉ là lửa… mà là thiên hỏa có thể thiêu rụi cả chiến trường trong chớp mắt."
-                        data-skill="Hoả Thiên Lĩnh Vực, Sát thần chi quang, Thiên Mộng Khiên"
-                        data-rarity="Thần thoại (UR)">CHI TIẾT</button>
+                    <span class="pet-type type-fire">Hệ Hỏa</span>
+                    <div class="pet-stats"><span>⚔️ 8.800</span><span>❤️ 8.000</span></div>
+                    <button class="btn-cyan" onclick="openModal(this)" data-desc="Sinh ra từ tâm điểm thiên hỏa, mang đôi cánh lửa đỏ xé toạc tầng mây." data-skill="Hoả Thiên Lĩnh Vực, Sát thần chi quang" data-rarity="Thần thoại (UR)">CHI TIẾT</button>
                 </div>
             </div>
-            <div class="pet-item">
+
+            <div class="pet-item type-grass">
                 <div class="pet-image-container">
                     <img src="anhrong/lucvanlong.png" alt="Lục Vân Long">
                 </div>
                 <div class="pet-info">
                     <h3>Lục Vân Long</h3>
                     <span class="pet-type type-grass">Hệ Mộc</span>
-                    <div class="pet-stats">
-                        <span>⚔️ 16.600</span>
-                        <span>❤️ 10.000</span>
-                    </div>
-                    <button class="btn-cyan" onclick="openModal(this)"
-                        data-desc="Thần long của mây xanh và linh khí trời đất. Ẩn mình giữa tầng mây lục sắc, thân rồng uốn lượn như hòa vào gió. Lục Vân Long không ồn ào xuất hiện, nhưng mỗi khi lộ diện là báo hiệu thiên tượng đổi thay."
-                        data-skill="Vân cuộc thánh quang, Chi Vân Hống, Lục Vân chi bảo, Lưu linh thần quang"
-                        data-rarity="Thần thoại (UR)">CHI TIẾT</button>
+                    <div class="pet-stats"><span>⚔️ 16.600</span><span>❤️ 10.000</span></div>
+                    <button class="btn-cyan" onclick="openModal(this)" data-desc="Thần long của mây xanh và linh khí, ẩn mình báo hiệu thiên tượng đổi thay." data-skill="Vân cuộc thánh quang, Lưu linh thần quang" data-rarity="Thần thoại (UR)">CHI TIẾT</button>
                 </div>
             </div>
-            </div>
+
+        </div>
     </main>
 
     <div id="pet-detail-modal" class="modal">
@@ -296,18 +223,9 @@
                 <div class="modal-right">
                     <h2 id="modal-pet-name">Tên Linh Thú</h2>
                     <table class="info-table">
-                        <tr>
-                            <th>Đặc điểm:</th>
-                            <td id="modal-desc">Đang tải...</td>
-                        </tr>
-                        <tr>
-                            <th>Kỹ năng:</th>
-                            <td id="modal-skill">Đang tải...</td>
-                        </tr>
-                        <tr>
-                            <th>Độ hiếm:</th>
-                            <td><span class="rarity-tag" id="modal-rarity">Thường</span></td>
-                        </tr>
+                        <tr><th>Đặc điểm:</th><td id="modal-desc">Đang tải...</td></tr>
+                        <tr><th>Kỹ năng:</th><td id="modal-skill">Đang tải...</td></tr>
+                        <tr><th>Độ hiếm:</th><td><span class="rarity-tag" id="modal-rarity">Thường</span></td></tr>
                     </table>
                 </div>
             </div>
@@ -315,8 +233,8 @@
     </div>
 
     <script src="script.js"></script>
-    <footer style="text-align: center; color: rgba(255,255,255,0.5); padding-bottom: 30px;">
-        <p>© 2026 Trần Văn Danh 231A010800</p>
+    <footer style="text-align: center; color: rgba(255,255,255,0.5); padding: 30px 0;">
+        <p>© 2026 Trần Văn Danh - 231A010800</p>
     </footer>
 </body>
 </html>

@@ -39,23 +39,23 @@ body {
    3. BANNER CHÍNH
    ========================================= */
 .banner-main {
-    display: flex;            /* Kích hoạt Flexbox */
-    justify-content: center;   /* Ép ảnh vào chính giữa theo chiều ngang */
-    align-items: center;       /* Căn giữa theo chiều dọc */
-    width: 100%;               /* Bắt buộc khung phải rộng hết màn hình */
-    margin: 30px 0;            /* Khoảng cách trên dưới */
+    display: flex;           
+    justify-content: center;  
+    align-items: center;      
+    width: 100%;              
+    margin: 30px 0;          
     padding: 0;
-    box-sizing: border-box;    /* Đảm bảo không bị tràn màn hình */
+    box-sizing: border-box;    
 }
 
 .banner-main img {
-    width: 70%;                /* Kích thước ảnh bạn muốn */
-    max-width: 1000px;         /* Không cho ảnh quá to khi màn hình lớn */
-    height: auto;              /* Giữ đúng tỷ lệ ảnh không bị méo */
-    border-radius: 25px;       /* Bo góc giống hình mẫu */
+    width: 70%;                
+    max-width: 1000px;         
+    height: auto;              
+    border-radius: 25px;       
     box-shadow: 0 0 30px rgba(0,0,0,0.5);
     border: 3px solid rgba(255, 255, 255, 0.1);
-    display: block;            /* Loại bỏ khoảng trống thừa dưới ảnh */
+    display: block;            
     animation: glow-pulse 3s infinite alternate;
 }
 
@@ -74,18 +74,30 @@ body {
 }
 
 .main-title {
-    font-size: 80px;
-    margin: 20px 0;
-    display: block; 
-    width: fit-content;
-    padding: 10px; 
+    font-size: 6vw;   
+    font-weight: bold;
+    text-transform: uppercase;
+    white-space: nowrap;       
+    display: flex;             
+    justify-content: center;   
+    align-items: center;       
+    gap: 20px;               
+    width: 100%;
+    margin: 60px 0 10px 0;
     background: linear-gradient(to bottom, #fefe04, #ea0505);
-    background-clip: text; 
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     filter: drop-shadow(0 0 15px rgba(255, 0, 0, 0.5));
-    font-weight: bold;
-    text-align: center;
+}
+
+.subtitle {
+    display: block;
+    width: 100%;
+    text-align: center;   
+    color: #fbff03;       
+    font-size: 18px;
+    margin-bottom: 40px;
+    opacity: 0.9;
 }
 
 .cta-group {
@@ -94,7 +106,6 @@ body {
     margin-bottom: 40px;
 }
 
-/* Nút đỏ phát sáng */
 .btn-cyan {
     background: #f6ff00;
     color: rgb(21, 20, 20);
@@ -120,7 +131,7 @@ body {
 .bottom-menu {
     display: flex;
     justify-content: center;
-    gap: 30px; /* Khoảng cách giữa các nút hồng */
+    gap: 30px; 
     margin-top: 20px;
 }
 
@@ -133,24 +144,16 @@ body {
     cursor: pointer;
     font-weight: bold;
     transition: 0.3s;
-    display: inline-flex; /* Giúp căn giữa icon và chữ bên trong thẻ a */
+    display: inline-flex; 
     align-items: center;
-    text-decoration: none; /* Bỏ gạch chân cho thẻ a */
-    display: inline-flex;     /* Để icon và chữ nằm thẳng hàng */
-    align-items: center;      /* Căn giữa theo chiều dọc */
-    justify-content: center;   /* Căn giữa theo chiều ngang */
-    
-    font-size: 14px;          /* Cố định cỡ chữ cho tất cả các nút */
-    font-weight: bold;        /* Ép tất cả đều in đậm như nhau */
-    text-transform: uppercase; /* In hoa hết cho đồng bộ */
-    text-decoration: none;    /* Bỏ gạch chân cho thẻ <a> */
-    
-    /* Đảm bảo chiều rộng và cao tương đồng */
+    text-decoration: none; 
+    font-size: 14px;          
+    text-transform: uppercase; 
     min-width: 160px;         
     height: 45px;             
-    box-sizing: border-box;   /* Để padding không làm nở nút */
+    box-sizing: border-box;  
+    justify-content: center;
 }
-
 
 .menu-item:hover, .menu-item.active {
     background: #ffff01;
@@ -166,7 +169,7 @@ body {
     display: flex;
     justify-content: center;
     width: 100%;
-    margin: 80px 0 50px 0; /* Cách xa menu hồng 80px */
+    margin: 80px 0 50px 0; 
 }
 
 .card {
@@ -186,27 +189,6 @@ body {
     transform: translateY(-10px);
     box-shadow: 0 0 20px #20e3b2;
 }
-
-/* =========================================
-   7. THƯ VIỆN THÚ CƯNG (PET GRID)
-   ========================================= */
-.pet-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 30px;
-}
-
-.pet-item {
-    background: rgba(255, 255, 255, 0.05);
-    border-radius: 20px;
-    padding: 20px;
-    text-align: center;
-    border: 1px solid rgba(183, 134, 255, 0.3);
-    position: relative; /* Để lớp phủ nằm đúng vị trí */
-    overflow: hidden; /* Ẩn phần lớp phủ tràn ra ngoài */
-}
-
-/* Khối bao quanh các tin tức */
 .news-events {
     display: flex;
     justify-content: center;
@@ -214,12 +196,11 @@ body {
     margin: 40px auto;
     width: 90%;
     max-width: 1100px;
-    flex-wrap: wrap; /* Tự động xuống hàng trên điện thoại */
+    flex-wrap: wrap; 
 }
 
-/* Từng ô tin tức nhỏ */
 .news-card {
-    background: rgba(255, 255, 255, 0.05); /* Nền tối mờ theo yêu cầu */
+    background: rgba(255, 255, 255, 0.05); 
     border: 1px solid rgba(255, 255, 255, 0.1);
     border-radius: 15px;
     padding: 20px;
@@ -237,7 +218,6 @@ body {
     box-shadow: 0 0 20px rgba(255, 107, 175, 0.2);
 }
 
-/* Nhãn sự kiện (HOT/NEW) */
 .news-tag {
     position: absolute;
     top: 10px;
@@ -253,7 +233,7 @@ body {
 .news-card h3 {
     margin: 15px 0 10px 0;
     font-size: 18px;
-    color: #fefe04; /* Màu vàng giống tiêu đề chính */
+    color: #fefe04;
 }
 
 .news-card p {
@@ -269,67 +249,11 @@ body {
     color: #888;
 }
 /* =========================================
-   8. TRAILER MODAL (FIX KHOẢNG CÁCH)
+   7. THƯ VIỆN THÚ CƯNG (PET GRID)
    ========================================= */
-.modal {
-    display: none; 
-    position: fixed; 
-    z-index: 9999; 
-    left: 0; 
-    top: 0; 
-    width: 100%; 
-    height: 100%; 
-    background-color: rgba(0,0,0,0.9);
-    
-    /* Kích hoạt Flexbox để căn giữa nội dung hoàn hảo */
-    display: none; /* Sẽ được JS đổi thành 'flex' khi mở */
-    justify-content: center;
-    align-items: center;
-}
-
-.modal-content {
-    position: relative; 
-    /* Xóa margin: 5% auto vì đã có flexbox căn giữa */
-    width: 80%; 
-    max-width: 800px;
-    background: #000;
-    border-radius: 15px;
-    border: 2px solid #ff6baf;
-    box-shadow: 0 0 30px rgba(0,0,0,0.8);
-    line-height: 0; /* Khử khoảng trống thừa dưới video */
-}
-
-#trailer-video {
-    width: 100%;
-    height: auto;
-    display: block;
-    border-radius: 50px;
-}
-
-.close-btn { 
-    position: absolute; 
-    top: -45px; 
-    right: 0; 
-    color: white; 
-    font-size: 40px; 
-    cursor: pointer;
-    line-height: 1;
-}
-
-/* Responsive cho màn hình nhỏ (điện thoại) */
-@media (max-width: 768px) {
-    .modal-content {
-        width: 95%; /* Trên điện thoại thì video to ra một chút */
-    }
-    .close-btn {
-        top: -40px;
-        right: 10px;
-    }
-}
-/* Khung lưới chứa Pet */
 .pet-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); /* Tự động xuống hàng khi hết chỗ */
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); 
     gap: 25px;
     padding: 20px;
     width: 100%;
@@ -337,7 +261,6 @@ body {
     margin: 0 auto;
 }
 
-/* Thẻ Pet cá nhân */
 .pet-item {
     background: rgba(45, 20, 80, 0.6);
     border: 2px solid rgba(255, 255, 255, 0.1);
@@ -348,34 +271,32 @@ body {
     overflow: hidden;
     display: flex;
     flex-direction: column;
-    justify-content: space-between; /* Đẩy các phần tử cách đều nhau */
+    justify-content: space-between; 
 }
-
 .pet-item:hover {
     transform: translateY(-10px);
     border-color: #fdf905;
     box-shadow: 0 10px 30px rgba(253, 249, 5, 0.2);
-    
 }
 
 .pet-item img {
     width: 100%;
     height: 180px;
-    object-fit: contain; /* Giữ ảnh không bị bóp méo */
+    object-fit: contain; 
     margin-bottom: 15px;
 }
-/* Cố định không gian cho tên rồng để các nút luôn thẳng hàng */
+
 .pet-info h3 {
-    height: 3em;        /* Cố định chiều cao tương đương 2 dòng chữ */
-    line-height: 1.5em; /* Khoảng cách giữa các dòng */
+    height: 3em;        
+    line-height: 1.5em; 
     margin: 10px 0;
-    display: flex;      /* Dùng flex để căn giữa chữ */
+    display: flex;      
     align-items: center; 
     justify-content: center;
     font-size: 18px;
-    overflow: hidden;   /* Ẩn nếu tên rồng quá dài vượt mức 2 dòng */
+    overflow: hidden;   
 }
-/* Chỉ số sức mạnh nhỏ */
+
 .pet-stats {
     display: flex;
     justify-content: space-around;
@@ -390,9 +311,11 @@ body {
 .type-grass { color: #7cfc00; font-weight: bold; }
 .type-soul { color: #bf00ff; font-weight: bold; }
 .type-ice { color: #94f8fd; font-weight: bold; }
-.type-metal { color:rgb(149, 149, 149)d; font-weight: bold; }
+.type-metal { color:rgb(255, 242, 0); font-weight: bold; }
 
-/* Nền tối bao phủ toàn màn hình */
+/* =========================================
+   8. MODAL CHI TIẾT
+   ========================================= */
 .modal {
     display: none; 
     position: fixed;
@@ -402,7 +325,6 @@ body {
     align-items: center; justify-content: center;
 }
 
-/* Khung chứa nội dung */
 .modal-container {
     background: #2d1450;
     width: 90%; max-width: 850px;
@@ -412,7 +334,6 @@ body {
     box-shadow: 0 0 30px rgba(253, 249, 5, 0.2);
 }
 
-/* Chia 2 cột */
 .modal-body {
     display: flex;
     gap: 30px;
@@ -420,10 +341,8 @@ body {
 }
 
 .modal-left { flex: 1; }
-
 .modal-right { flex: 1.2; color: white; }
 
-/* Tùy chỉnh bảng thông tin */
 .info-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
 .info-table th, .info-table td {
     padding: 15px 10px;
@@ -435,31 +354,29 @@ body {
 
 .close-btn { 
     position: absolute; 
-    top: 15px;      /* Chỉnh lại vị trí cho đẹp */
+    top: 15px; 
     right: 20px;    
-    color: #ff6baf; /* Đổi sang màu hồng/vàng cho nổi bật */
+    color: #ff6baf; 
     font-size: 40px; 
     cursor: pointer;
-    z-index: 1001;  /* Đảm bảo nằm trên cùng */
+    z-index: 1001;  
     transition: 0.3s;
 }
 
-.close-btn:hover {
-    color: #fefe04;
-    transform: rotate(90deg); /* Xoay nhẹ khi hover cho xịn */
-}
+/* =========================================
+   9. BỘ LỌC (FILTER)
+   ========================================= */
 .filter-menu {
     display: flex;
     justify-content: center; 
     flex-wrap: wrap;
     gap: 15px;
     margin: 30px 0;
-    padding-left: 5px; /* Đẩy từ bên phải qua, khiến nó lệch về trái */
     width: 100%;
 }
 
 .filter-btn {
-    background: rgba(45, 20, 80, 0.8); /* Màu tím đậm trùng với Modal */
+    background: rgba(45, 20, 80, 0.8);
     color: white;
     border: 2px solid #fbff03;
     padding: 10px 25px;
@@ -471,41 +388,29 @@ body {
     font-size: 14px;
 }
 
-/* Hiệu ứng khi được chọn hoặc di chuột vào */
 .filter-btn.active, .filter-btn:hover {
     background: #fbff03;
     color: #1a0a2e;
     box-shadow: 0 0 20px #fbff03;
-    transform: translateY(-3px); /* Nổi lên một chút */
 }
-/* --- CSS CHO TRANG TÍNH NĂNG --- */
+
+/* =========================================
+   10. TRANG TÍNH NĂNG
+   ========================================= */
 .feature-container {
     display: grid;
-    /* Cố định 4 cột bằng nhau trên màn hình máy tính */
-    grid-template-columns: repeat(4, 1fr); 
-    gap: 20px; /* Khoảng cách giữa các thẻ */
-    width: 95%; /* Mở rộng chiều rộng một chút để đủ chỗ cho 4 thẻ */
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+    gap: 20px;
+    width: 90%;
     max-width: 1200px;
-    margin: 50px auto;
-}
-
-/* Quan trọng: Để trên điện thoại không bị quá nhỏ, chúng ta thêm dòng này */
-@media (max-width: 1024px) {
-    .feature-container {
-        grid-template-columns: repeat(2, 1fr); /* Màn hình máy tính bảng hiện 2 cột */
-    }
-}
-
-@media (max-width: 600px) {
-    .feature-container {
-        grid-template-columns: 1fr; /* Màn hình điện thoại hiện 1 cột */
-    }
+    margin: 80px auto; 
+    padding-bottom: 50px;
 }
 
 .feature-card {
     background: rgba(45, 20, 80, 0.7);
     border: 2px solid #fbff03;
-    padding: 20px; /* Giảm xuống để nằm vừa 1 hàng */
+    padding: 20px;
     border-radius: 20px;
     text-align: center;
     transition: 0.3s;
@@ -515,26 +420,29 @@ body {
     align-items: center;
 }
 
-.feature-card:hover {
-    transform: translateY(-10px);
-    box-shadow: 0 10px 30px rgba(251, 255, 3, 0.2);
-    background: rgba(65, 30, 110, 0.9);
-}
-
-.feature-icon {
-    font-size: 50px;
-    margin-bottom: 20px;
+footer, .footer-info {
+    width: 100%;          
+    text-align: center;   
+    padding: 40px 0;    
     display: block;
+    color: #cccccc;
+    background: rgba(0, 0, 0, 0.3); 
+    line-height: 2;
 }
 
-.feature-card h3 {
-    color: #fbff03;
-    margin-bottom: 15px;
-    font-size: 22px;
-}
+.feature-icon { font-size: 50px; margin-bottom: 20px; }
+.feature-card h3 { color: #fbff03; margin-bottom: 15px; font-size: 22px; }
+.feature-card p { color: #e0e0e0; line-height: 1.6; font-size: 15px; }
 
-.feature-card p {
-    color: #e0e0e0;
-    line-height: 1.6;
-    font-size: 15px;
+/* Responsive */
+@media (max-width: 1024px) {
+    .feature-container { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 600px) {
+    .feature-container { grid-template-columns: 1fr; }
+}
+@media (max-width: 768px) {
+    .main-title {
+        font-size: 50px; 
+    }
 }
